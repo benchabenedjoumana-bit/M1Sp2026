@@ -112,10 +112,12 @@
 
       <div class="report-placeholder">
         <!-- STUDENTS: Replace the paragraphs below with your own scientific conclusion. -->
-        <h3>Final conclusion — STUDENT WORK</h3>
-        <p><strong>Research team note:</strong> Identify the most important result that changes how the initial study findings should be interpreted. Explain what you first observed, what the additional comparison revealed, and why your conclusion changed.</p>
-        <p>Write your own short, evidence-based conclusion here, using the results of the four-hospital NOVIRA-26 study. State one important limitation of the findings.</p>
-        <p><strong>Replace this entire message with your final report before publication.</strong></p>
+       <h3>Final conclusion</h3>
+<p>The analysis of the NOVIRA-26 dataset revealed an important difference between the overall results and those obtained after taking the patients’ initial risk level into account.</p>
+<p>Initially, the hospitalization rate appeared to be higher among patients who received AVX-7 (30.9%) than among those who received standard treatment (15.7%). However, this first observation does not take into account the differences in the patients’ initial health conditions between the two groups. In fact, 47.3% of the patients in the AVX-7 group were classified as high-risk, compared with only 3.1% in the standard treatment group.</p>
+<p>After dividing the patients according to their risk level, the results changed. The hospitalization rate was lower in the AVX-7 group across all three categories: low-risk patients (2.6% with AVX-7 versus 9.1% with standard treatment), moderate-risk patients (16.5% with AVX-7 versus 29.1% with standard treatment), and high-risk patients (51.3% with AVX-7 versus 68.6% with standard treatment).</p>
+<p>This reversal in the results illustrates Simpson’s paradox.</p>
+<p><strong>Conclusion:</strong> The initial comparison between the two treatments was misleading because the AVX-7 group included a much higher proportion of high-risk patients. Although the results after stratification show lower hospitalization rates in the AVX-7 group, they are not sufficient to prove that this treatment is more effective. One important limitation is that, in our study, the difference between AVX-7 and standard care may be influenced by the fact that patients who received AVX-7 were at higher risk from the start. Therefore, we cannot know whether the difference is due to the treatment alone or to the patients' condition.</p>
       </div>
 
       <figure class="final-graph">
@@ -124,12 +126,58 @@
              Insert your graph directly in this HTML file (for example, with an inline SVG chart),
              so that all project content remains in the four provided files.
              Do not use AI to write or interpret your scientific conclusion. -->
-        <div class="graph-placeholder">
-          <strong>INSERT YOUR SCIENTIFIC GRAPH HERE</strong>
-          <span>Insert a graph showing the key result discussed in your final conclusion. Replace this placeholder with the graph before publication.</span>
-        </div>
-        <figcaption>Key study finding · Students will add their graph here</figcaption>
-      </figure>
+            <svg viewBox="0 0 760 450" role="img" aria-label="Hospitalization rate (%) by treatment, overall and by baseline risk level" style="width:100%;max-width:880px;height:auto;display:block;margin:auto;font-family:Arial,sans-serif;">
+<text x="380" y="24" text-anchor="middle" font-size="16" font-weight="700" fill="#15324b">Hospitalization rate (%) by treatment</text>
+<path d="M70 340H740M70 265H740M70 190H740M70 115H740M70 40H740" stroke="#dbe5e9"/>
+<path d="M70 40V340H740" fill="none" stroke="#617382" stroke-width="1.5"/>
+<path d="M237 40V370" stroke="#bed0da" stroke-width="1.5" stroke-dasharray="5 5"/>
+<g text-anchor="end" font-size="12" fill="#617382">
+<text x="60" y="344">0%</text>
+<text x="60" y="269">20%</text>
+<text x="60" y="194">40%</text>
+<text x="60" y="119">60%</text>
+<text x="60" y="44">80%</text>
+</g>
+<g fill="#237892">
+<rect x="104" y="224" width="46" height="116"/>
+<rect x="271" y="330" width="46" height="10"/>
+<rect x="439" y="278" width="46" height="62"/>
+<rect x="606" y="148" width="46" height="192"/>
+</g>
+<g fill="#bd6b3b">
+<rect x="158" y="281" width="46" height="59"/>
+<rect x="325" y="306" width="46" height="34"/>
+<rect x="493" y="231" width="46" height="109"/>
+<rect x="660" y="83" width="46" height="257"/>
+</g>
+<g text-anchor="middle" font-size="13" font-weight="700" fill="#253b4d">
+<text x="127" y="218">30.9%</text>
+<text x="294" y="324">2.6%</text>
+<text x="462" y="272">16.5%</text>
+<text x="629" y="142">51.3%</text>
+<text x="181" y="275">15.7%</text>
+<text x="348" y="300">9.1%</text>
+<text x="516" y="225">29.1%</text>
+<text x="683" y="77">68.6%</text>
+</g>
+<g text-anchor="middle" font-size="13" font-weight="700" fill="#15324b">
+<text x="154" y="362">Overall</text>
+<text x="321" y="362">Low risk</text>
+<text x="489" y="362">Moderate risk</text>
+<text x="656" y="362">High risk</text>
+</g>
+<g text-anchor="middle" font-size="11" fill="#617382">
+<text x="152" y="380">(all patients)</text>
+<text x="487" y="380">(by baseline risk level)</text>
+</g>
+<rect x="270" y="418" width="14" height="14" fill="#237892"/>
+<rect x="380" y="418" width="14" height="14" fill="#bd6b3b"/>
+<g font-size="13" fill="#253b4d">
+<text x="291" y="430">AVX-7</text>
+<text x="401" y="430">Standard care</text>
+</g>
+</svg>
+<figcaption>Observed hospitalization rates by treatment, for all patients and by baseline risk level (NOVIRA-26 data).</figcaption> </figure>
     </section>
   </main>
   <footer>NOVIRA-26 Hospital Research Network · Fictional teaching simulation · No real patient data · Not a clinical recommendation.</footer>
